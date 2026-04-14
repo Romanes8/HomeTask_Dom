@@ -10,7 +10,7 @@ export default class Field {
 
     const body = document.querySelector('body');
     if (body) {
-      body.prepend(container); // Исправлено: insertBefore → prepend
+      body.prepend(container); 
     }
 
     const field = document.createElement('div');
@@ -18,7 +18,7 @@ export default class Field {
     field.classList.add('field');
 
     const size = Math.floor(this.size);
-    const cellCount = size > 0 ? size * size : 0; // Обработка отрицательных/нулевых значений
+    const cellCount = size > 0 ? size * size : 0; 
 
     for (let i = 0; i < cellCount; i++) {
       const cell = document.createElement('div');
